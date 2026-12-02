@@ -1,0 +1,17 @@
+# Backend Node.js
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/data/local_db.json
+
+# Flutter
+portal_controle_ponto/build/
+portal_controle_ponto/.dart_tool/
+portal_controle_ponto/android/local.properties
+portal_controle_ponto/.flutter-plugins-dependencies
+
+# Firebase & OS
+.firebase/
+*.log
+.DS_Store
+Thumbs.db
